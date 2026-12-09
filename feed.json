@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:29:46.579246+00:00",
+  "updated": "2026-12-09T03:50:21.963722+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -56,25 +56,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/11/12/46406a67-caab-4aea-9f45-c99050cca8e4.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-b45eb9ec3c933ed3b60c886a",
-      "title": "[Shanghai] DOMi & JD BECK - Who Asked? 2026 Tour",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-08",
-      "end": "2026-12-08",
-      "venue": "Modern Sky Lab (Ruihong Tiandi)",
-      "url": "https://www.smartshanghai.com/event/domi-jd-beck-who-asked-2026-tour-shanghai-2026-12-08",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/domi-jd-beck-who-asked-2026-tour-shanghai-2026-12-08",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/09/17/c330fa28-2bf0-4d55-a2c3-a0d2f9f77d99.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -819,6 +800,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-c8c3980a7664aa3388c85ee2",
+      "title": "The Australian Pink Floyd Show",
+      "region": "UAE",
+      "city": "Downtown Dubai",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "venue": "Dubai Opera",
+      "url": "https://www.dubaiopera.com/en/events/rock/the-australian-pink-floyd-show",
+      "officialUrl": "https://www.dubaiopera.com/en/events/rock/the-australian-pink-floyd-show",
+      "ticketUrl": "https://www.dubaiopera.com/en/events/rock/the-australian-pink-floyd-show",
+      "category": "Other",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1796018190700-370439442.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "mashina-2027-cy",
       "title": "Машина времени / Mashina Vremeni",
       "region": "Cyprus",
@@ -1025,6 +1025,25 @@
       "status": "scheduled",
       "comment": "Automatically indexed from Hong Kong Arts Festival. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://cdn.artsfestival.org/full/uploads/noco/pcevojjid8g4m7f/m3800o6ufuo429t/cpjl1r38z5wrat1/Alison Lau Stan Geudens in Recital_1_horizontal_Lu2xB.webp",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
+      "id": "crawl-3bfb4bc9f6b17fd8946e482f",
+      "title": "David Garrett Immortal World Tour",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-02-21",
+      "end": "2027-02-21",
+      "venue": "Shanghai Oriental Art Center",
+      "url": "https://www.smartshanghai.com/event/david-garrett-immortal-world-tour-2027-02-21",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/david-garrett-immortal-world-tour-2027-02-21",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/08/55f830ea-7ec1-478f-a430-e343a4755d1d.png",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1434,10 +1453,10 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 1,
-      "records": 0,
+      "pages": 19,
+      "records": 18,
       "errors": [],
-      "status": "no parseable events / check source"
+      "status": "ok"
     },
     {
       "source": "Dubai Platinumlist",
