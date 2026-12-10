@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:50:21.963722+00:00",
+  "updated": "2026-12-10T04:08:09.015538+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -56,63 +56,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/11/12/46406a67-caab-4aea-9f45-c99050cca8e4.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-623d40488987e8e6ad69fe2b",
-      "title": "UAE National Orchestra presents Winter Concert",
-      "region": "UAE",
-      "city": "Downtown Dubai",
-      "date": "2026-12-09",
-      "end": "2026-12-09",
-      "venue": "Dubai Opera",
-      "url": "https://www.dubaiopera.com/en/events/concerts/uae-national-orchestra-presents-winter-concert",
-      "officialUrl": "https://www.dubaiopera.com/en/events/concerts/uae-national-orchestra-presents-winter-concert",
-      "ticketUrl": "https://www.dubaiopera.com/en/events/concerts/uae-national-orchestra-presents-winter-concert",
-      "category": "Other",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1793611983427-150940081.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-57936542096b409b535d71a0",
-      "title": "90's Alt-Rock Concert",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-09",
-      "end": "2026-12-09",
-      "venue": "The Pearl",
-      "url": "https://www.smartshanghai.com/event/week-of-rock-90-s-alt-rock-concert-2026-04-15",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/week-of-rock-90-s-alt-rock-concert-2026-04-15",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/04/27/00ed38b9-4df1-4365-9a1c-fec5e119aee5.png",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-8c2f050875c4d8872c6ad9ac",
-      "title": "SIX60 x Kawa: Shanghai Joint Show",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-09",
-      "end": "2026-12-09",
-      "venue": "Modern Sky Lab (Ruihong Tiandi)",
-      "url": "https://www.smartshanghai.com/event/six60-x-kawa-shanghai-joint-show-2026-12-09",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/six60-x-kawa-shanghai-joint-show-2026-12-09",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/11/11/f8b4dd46-fcf5-47ed-a83f-71734bb0e201.png",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -515,6 +458,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-5667981192f031e721fd74ec",
+      "title": "Xmas festival",
+      "region": "Cyprus",
+      "city": "Limassol",
+      "date": "2026-12-26",
+      "end": "2026-12-26",
+      "venue": "ETKO",
+      "url": "https://etkocyprus.com/events/xmasfestival",
+      "officialUrl": "https://etkocyprus.com/events/xmasfestival",
+      "ticketUrl": "",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from ETKO. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://www.back.etkocyprus.com/attachments/l330cLDdAJFWm9Dqx003mIcJ2FL1hDVs3m89rGes.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "crawl-168db0d75a81c0263edbc4d7",
       "title": "Live Concert: Music of the Silk Road · Echoes of the Tang Dynasty",
       "region": "China",
@@ -743,6 +705,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-f69fd5b507e9b63dba453412",
+      "title": "St. Vincent Live in Shanghai 2027",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "venue": "Echoland Shanghai",
+      "url": "https://www.smartshanghai.com/event/st-vincent-live-in-shanghai-2027-2027-01-20",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/st-vincent-live-in-shanghai-2027-2027-01-20",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/09/bce78140-e574-4618-a16a-58f4ba173301.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "etko-svetoliver",
       "title": "S.V.E.T / Oliver Koletzki",
       "region": "Cyprus",
@@ -777,7 +758,7 @@
       "priority": "High",
       "status": "scheduled",
       "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1793355895760-701675384.jpg",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1796804744400-787454375.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1412,8 +1393,8 @@
   "sourceHealth": [
     {
       "source": "ETKO",
-      "pages": 5,
-      "records": 4,
+      "pages": 6,
+      "records": 5,
       "errors": [],
       "status": "ok"
     },
@@ -1439,9 +1420,11 @@
     },
     {
       "source": "Info.cy Russian",
-      "pages": 26,
+      "pages": 25,
       "records": 0,
-      "errors": [],
+      "errors": [
+        "500 Server Error: Internal Server Error for url: https://info.cy/ru/afisha/coca-cola-truck-2026-12-20"
+      ],
       "status": "no parseable events / check source"
     },
     {
@@ -1453,8 +1436,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 19,
-      "records": 18,
+      "pages": 18,
+      "records": 17,
       "errors": [],
       "status": "ok"
     },
@@ -1490,8 +1473,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 25,
-      "records": 23,
+      "pages": 24,
+      "records": 22,
       "errors": [],
       "status": "ok"
     },
