@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:06:00.894869+00:00",
+  "updated": "2026-12-12T03:58:16.515272+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -76,63 +76,6 @@
       "image": "",
       "imageCredit": "",
       "status": "scheduled"
-    },
-    {
-      "id": "crawl-c3df0a782617a2ff02a36881",
-      "title": "Guy Manoukian",
-      "region": "UAE",
-      "city": "Downtown Dubai",
-      "date": "2026-12-11",
-      "end": "2026-12-11",
-      "venue": "Dubai Opera",
-      "url": "https://www.dubaiopera.com/en/events/concerts/guy-manoukian",
-      "officialUrl": "https://www.dubaiopera.com/en/events/concerts/guy-manoukian",
-      "ticketUrl": "https://www.dubaiopera.com/en/events/concerts/guy-manoukian",
-      "category": "Other",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1786597375449-404619819.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-e32944be0c4b9e9d0f2c5523",
-      "title": "Bohemian Rhapsody: Queen Tribute Concert",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-11",
-      "end": "2026-12-11",
-      "venue": "The Pearl",
-      "url": "https://www.smartshanghai.com/event/bohemian-rhapsody-queen-tribute-concert",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/bohemian-rhapsody-queen-tribute-concert",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/10/20/4fab937d-f7de-48e1-8e3f-73f7b3653f56.png",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-ea678a20723c8ae0cb7ffaff",
-      "title": "Sir Stephen Hough Piano Recital",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-11",
-      "end": "2026-12-11",
-      "venue": "Shanghai Concert Hall",
-      "url": "https://www.smartshanghai.com/event/sir-stephen-hough-piano-recital-2026-12-11",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/sir-stephen-hough-piano-recital-2026-12-11",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/11/18/de9dd0b9-9d0b-4228-84d0-18ee856d5290.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
     },
     {
       "id": "etko-gioliassiaandhim",
@@ -1434,8 +1377,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 18,
-      "records": 17,
+      "pages": 17,
+      "records": 16,
       "errors": [],
       "status": "ok"
     },
@@ -1471,8 +1414,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 24,
-      "records": 22,
+      "pages": 22,
+      "records": 20,
       "errors": [],
       "status": "ok"
     },
