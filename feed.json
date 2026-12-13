@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:58:16.515272+00:00",
+  "updated": "2026-12-13T04:09:06.355118+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -76,82 +76,6 @@
       "image": "",
       "imageCredit": "",
       "status": "scheduled"
-    },
-    {
-      "id": "etko-gioliassiaandhim",
-      "title": "Giolì & Assia / Andhim",
-      "region": "Cyprus",
-      "city": "Limassol",
-      "date": "2026-12-12",
-      "end": "2026-12-12",
-      "venue": "ETKO Hangar",
-      "url": "https://etkocyprus.com/events/gioliassiaandhim",
-      "officialUrl": "https://etkocyprus.com/events/gioliassiaandhim",
-      "ticketUrl": "https://etkocyprus.com/events/gioliassiaandhim",
-      "genre": "Electronic",
-      "category": "Music",
-      "priority": "High",
-      "comment": "Live instrumentation and vocals meet melodic electronic production.",
-      "image": "https://www.back.etkocyprus.com/attachments/oOOAG5v5AvBBtNvBOwucKz5NYcH7247bh2WO5LxW.jpg",
-      "imageCredit": "Official promoter artwork",
-      "status": "scheduled"
-    },
-    {
-      "id": "crawl-ad9ed252b19d948a08bb7873",
-      "title": "Gioli & Assia (live) / Andhim",
-      "region": "Cyprus",
-      "city": "Limassol",
-      "date": "2026-12-12",
-      "end": "2026-12-12",
-      "venue": "ETKO",
-      "url": "https://etkocyprus.com/events/gioliassiaandhim",
-      "officialUrl": "https://etkocyprus.com/events/gioliassiaandhim",
-      "ticketUrl": "",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from ETKO. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://www.back.etkocyprus.com/attachments/hwbW24qMtxIUfBwT81xKr3uaGkDvgeEpJGs3hu9U.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-f1eda3d2c915a57cbbf0c51b",
-      "title": "Imagine Dragons & 2000s Pop Tribute Concert",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-12",
-      "end": "2026-12-12",
-      "venue": "The Pearl",
-      "url": "https://www.smartshanghai.com/event/imagine-dragons-2000s-pop-tribute-concert-at-the-pearl",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/imagine-dragons-2000s-pop-tribute-concert-at-the-pearl",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/08/05/6a1d218d-fc59-47ab-aae1-b12de7d44352.png",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-d11bf8b8d8b8312fa1961e21",
-      "title": "Guitar and Accordion Concert by Meng Su and Félicien Brut",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-12",
-      "end": "2026-12-12",
-      "venue": "Shanghai Concert Hall",
-      "url": "https://www.smartshanghai.com/event/guitar-and-accordion-concert-by-meng-su-and-felicien-brut",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/guitar-and-accordion-concert-by-meng-su-and-felicien-brut",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/09/28/403c1f3a-3175-45b6-a383-db8487239262.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
     },
     {
       "id": "crawl-97482cd99e3a57dd5826e1a6",
@@ -1336,8 +1260,8 @@
   "sourceHealth": [
     {
       "source": "ETKO",
-      "pages": 6,
-      "records": 5,
+      "pages": 5,
+      "records": 4,
       "errors": [],
       "status": "ok"
     },
@@ -1414,8 +1338,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 22,
-      "records": 20,
+      "pages": 20,
+      "records": 18,
       "errors": [],
       "status": "ok"
     },
