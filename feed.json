@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:09:06.355118+00:00",
+  "updated": "2026-12-14T04:08:21.526692+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -37,82 +37,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/04/16/6c9c55f1-14c1-4004-9288-6295d0eed56b.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-73ec7de0726e51ae00d712a0",
-      "title": "Zaccai Curtis Quartet | Grammy-Winning Latin Jazz",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-04",
-      "end": "2026-12-13",
-      "venue": "Jazz at Lincoln Center Shanghai",
-      "url": "https://www.smartshanghai.com/event/zaccai-curtis-quartet-grammy-winning-latin-jazz-1",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/zaccai-curtis-quartet-grammy-winning-latin-jazz-1",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/11/12/46406a67-caab-4aea-9f45-c99050cca8e4.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "sole-dxb-2026",
-      "title": "Sole DXB",
-      "region": "UAE",
-      "city": "Dubai",
-      "date": "2026-12-11",
-      "end": "2026-12-13",
-      "venue": "The Square, Nad Al Sheba",
-      "url": "https://sole.digital/",
-      "officialUrl": "https://sole.digital/",
-      "ticketUrl": "https://sole.digital/tickets",
-      "genre": "Mixed genres",
-      "category": "Music",
-      "priority": "High",
-      "comment": "Overmono, Yussef Dayes, Masego, Digable Planets and more across music, design and street culture.",
-      "image": "",
-      "imageCredit": "",
-      "status": "scheduled"
-    },
-    {
-      "id": "crawl-97482cd99e3a57dd5826e1a6",
-      "title": "A Brilliant Broadway Night – Phillipa Soo & Steven Pasquale 2026 Concert",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-12",
-      "end": "2026-12-13",
-      "venue": "West Bund Theatre",
-      "url": "https://www.smartshanghai.com/event/a-brilliant-broadway-night-phillipa-soo-steven-pasquale-2026-concert",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/a-brilliant-broadway-night-phillipa-soo-steven-pasquale-2026-concert",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/10/21/13e78ba9-a4f0-4352-a81d-ca4f8e4cad8f.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-5ea1031edfccada417617916",
-      "title": "The Magical World – Classic Fantasy Film Concert",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-13",
-      "end": "2026-12-13",
-      "venue": "Shanghai City Theatre",
-      "url": "https://www.smartshanghai.com/event/the-magical-world-classic-fantasy-film-concert",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/the-magical-world-classic-fantasy-film-concert",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/11/10/c372beaf-1759-421a-b645-e8cf30a06b5e.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1287,9 +1211,11 @@
     },
     {
       "source": "Info.cy Russian",
-      "pages": 26,
+      "pages": 25,
       "records": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='info.cy', port=443): Read timed out. (read timeout=18)"
+      ],
       "status": "no parseable events / check source"
     },
     {
@@ -1338,8 +1264,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 20,
-      "records": 18,
+      "pages": 17,
+      "records": 15,
       "errors": [],
       "status": "ok"
     },
