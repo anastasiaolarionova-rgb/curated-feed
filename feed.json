@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:08:21.526692+00:00",
+  "updated": "2026-12-15T04:05:53.978347+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -18,25 +18,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/03/341adb26-dc44-48cf-bcfd-d2fedc2ede57.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-7a7b0687c0fbdaa70c08e8e2",
-      "title": "Laylive: A Lie-Down Concert in Tents",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-04-20",
-      "end": "2026-12-14",
-      "venue": "Jazz at Lincoln Center Shanghai",
-      "url": "https://www.smartshanghai.com/event/2026-04-20",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/2026-04-20",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/04/16/6c9c55f1-14c1-4004-9288-6295d0eed56b.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1161,6 +1142,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-88d0e4903c95fdaad680cf2e",
+      "title": "Broken Social Scene Live in Shanghai 2027",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-03-26",
+      "end": "2027-03-26",
+      "venue": "Star@ Culture Center",
+      "url": "https://www.smartshanghai.com/event/broken-social-scene-live-in-shanghai-2027-2027-03-26",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/broken-social-scene-live-in-shanghai-2027-2027-03-26",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/14/65856501-571f-40b4-ae79-da51dab23517.png",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "beabadoobee-2027-sg",
       "title": "beabadoobee: The Powerlines Tour",
       "region": "Singapore",
@@ -1211,11 +1211,9 @@
     },
     {
       "source": "Info.cy Russian",
-      "pages": 25,
+      "pages": 26,
       "records": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='info.cy', port=443): Read timed out. (read timeout=18)"
-      ],
+      "errors": [],
       "status": "no parseable events / check source"
     },
     {
@@ -1280,7 +1278,7 @@
     },
     {
       "source": "Esplanade",
-      "pages": 13,
+      "pages": 12,
       "records": 0,
       "errors": [],
       "status": "no parseable events / check source"
