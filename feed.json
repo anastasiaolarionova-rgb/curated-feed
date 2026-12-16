@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:05:53.978347+00:00",
+  "updated": "2026-12-16T03:06:22.495358+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -227,6 +227,25 @@
       "status": "scheduled",
       "comment": "Automatically indexed from ETKO. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://www.back.etkocyprus.com/attachments/l330cLDdAJFWm9Dqx003mIcJ2FL1hDVs3m89rGes.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
+      "id": "crawl-a283de54dcce387ec1cd3b1a",
+      "title": "Jazz Sunday at Abbey Road",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "Abbey Road",
+      "url": "https://www.smartshanghai.com/event/live-jazz-band-and-brunch-at-abbey-road",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/live-jazz-band-and-brunch-at-abbey-road",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/15/aabd1c75-ecc5-4b49-922d-d267c811ebaa.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -477,6 +496,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-7db76d31a6a31a5f6ab587d2",
+      "title": "Chen Sa Piano Recital – Brahms in Focus",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "venue": "Shanghai Concert Hall",
+      "url": "https://www.smartshanghai.com/event/sa-chen-piano-recital-brahms-in-focus-2027-01-16",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/sa-chen-piano-recital-brahms-in-focus-2027-01-16",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/15/01ff4683-7aa6-4df6-ae4e-109cd860e537.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "crawl-f69fd5b507e9b63dba453412",
       "title": "St. Vincent Live in Shanghai 2027",
       "region": "China",
@@ -572,6 +610,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-41cb1d2714293224b412f048",
+      "title": "Steinway Series: Schubert – Maximilian Kromer",
+      "region": "UAE",
+      "city": "Downtown Dubai",
+      "date": "2027-01-31",
+      "end": "2027-01-31",
+      "venue": "Dubai Opera",
+      "url": "https://www.dubaiopera.com/en/events/piano/steinway-series-schubert-maximilian-kromer",
+      "officialUrl": "https://www.dubaiopera.com/en/events/piano/steinway-series-schubert-maximilian-kromer",
+      "ticketUrl": "https://www.dubaiopera.com/en/events/piano/steinway-series-schubert-maximilian-kromer",
+      "category": "Other",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1796975990479-452170073.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "mashina-2027-cy",
       "title": "Машина времени / Mashina Vremeni",
       "region": "Cyprus",
@@ -608,6 +665,25 @@
       "image": "https://www.back.etkocyprus.com/attachments/teVTttJCWSUvMLOwcjLMZsdn9Oys58DhowI6Q7HI.jpg",
       "imageCredit": "Source listing image; rights remain with owner",
       "status": "scheduled"
+    },
+    {
+      "id": "crawl-00db22e461b256094f8fe080",
+      "title": "Steinway Series: Beethoven – Wataru Hisasue",
+      "region": "UAE",
+      "city": "Downtown Dubai",
+      "date": "2027-02-07",
+      "end": "2027-02-07",
+      "venue": "Dubai Opera",
+      "url": "https://www.dubaiopera.com/en/events/piano/steinway-series-beethoven-wataru-hisasue",
+      "officialUrl": "https://www.dubaiopera.com/en/events/piano/steinway-series-beethoven-wataru-hisasue",
+      "ticketUrl": "https://www.dubaiopera.com/en/events/piano/steinway-series-beethoven-wataru-hisasue",
+      "category": "Other",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1796976988742-454056039.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
     },
     {
       "id": "crawl-2846584c137fcc57238d843d",
@@ -1225,8 +1301,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 17,
-      "records": 16,
+      "pages": 19,
+      "records": 18,
       "errors": [],
       "status": "ok"
     },
@@ -1262,8 +1338,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 17,
-      "records": 15,
+      "pages": 19,
+      "records": 17,
       "errors": [],
       "status": "ok"
     },
