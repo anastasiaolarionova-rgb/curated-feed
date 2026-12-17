@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:06:22.495358+00:00",
+  "updated": "2026-12-17T03:08:17.473291+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -18,25 +18,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/03/341adb26-dc44-48cf-bcfd-d2fedc2ede57.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-71385e550820792fd2d3cdc1",
-      "title": "Denis Matsuev in Concert",
-      "region": "UAE",
-      "city": "Downtown Dubai",
-      "date": "2026-12-16",
-      "end": "2026-12-16",
-      "venue": "Dubai Opera",
-      "url": "https://www.dubaiopera.com/en/events/concerts/denis-matsuev-concert",
-      "officialUrl": "https://www.dubaiopera.com/en/events/concerts/denis-matsuev-concert",
-      "ticketUrl": "https://www.dubaiopera.com/en/events/concerts/denis-matsuev-concert",
-      "category": "Other",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1794982917446-874536841.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -150,7 +131,7 @@
       "priority": "High",
       "status": "scheduled",
       "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1794401778465-159319528.jpg",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1797434134731-395130624.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1301,8 +1282,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 19,
-      "records": 18,
+      "pages": 18,
+      "records": 17,
       "errors": [],
       "status": "ok"
     },
