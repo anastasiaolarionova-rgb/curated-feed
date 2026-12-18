@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:08:17.473291+00:00",
+  "updated": "2026-12-18T03:08:54.243090+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -18,25 +18,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/03/341adb26-dc44-48cf-bcfd-d2fedc2ede57.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-256ef4296bd6970aae814192",
-      "title": "Asham Eblees Bel Shanta",
-      "region": "UAE",
-      "city": "Downtown Dubai",
-      "date": "2026-12-17",
-      "end": "2026-12-17",
-      "venue": "Dubai Opera",
-      "url": "https://www.dubaiopera.com/en/events/comedy/asham-eblees-bel-shanta",
-      "officialUrl": "https://www.dubaiopera.com/en/events/comedy/asham-eblees-bel-shanta",
-      "ticketUrl": "https://www.dubaiopera.com/en/events/comedy/asham-eblees-bel-shanta",
-      "category": "Other",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1795093461649-464774601.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -306,6 +287,25 @@
       "status": "scheduled"
     },
     {
+      "id": "crawl-b16450c7aa9c73304b91ce32",
+      "title": "The Beatles and the British Invasion",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-03",
+      "end": "2027-01-03",
+      "venue": "The Pearl",
+      "url": "https://www.smartshanghai.com/event/the-beatles-and-the-british-invasion-at-the-pearl-2025-12-28",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/the-beatles-and-the-british-invasion-at-the-pearl-2025-12-28",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/07/31/255159a2-4bf4-4faa-b232-4bfa7f0f80fe.png",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "crawl-f9d2189b5f6ee1a3f7b2f459",
       "title": "An Evening With Michael McIntyre",
       "region": "UAE",
@@ -420,6 +420,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-5c25791edceabce4c856a6ac",
+      "title": "Nu Metal Night",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "The Pearl",
+      "url": "https://www.smartshanghai.com/event/week-of-rock-nu-metal-night-2026-04-11",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/week-of-rock-nu-metal-night-2026-04-11",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/17/9baf6da1-8ed0-41f1-a866-cf092f182d0e.png",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "crawl-e1feeab050f4c21b561a182b",
       "title": "Tony Ann",
       "region": "UAE",
@@ -436,6 +455,25 @@
       "status": "scheduled",
       "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1782215068421-182531352.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
+      "id": "crawl-dab0e7b6a4f9ab0125165a1a",
+      "title": "Girls Just Wanna Have Fun - The Ultimate Girls Night Out Concert",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "The Pearl",
+      "url": "https://www.smartshanghai.com/event/cruel-summer-the-ultimate-summer-pop-concert-2026-at-the-pearl",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/cruel-summer-the-ultimate-summer-pop-concert-2026-at-the-pearl",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/17/529807ae-6e36-4f7f-8b58-e6e11e11b945.png",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -553,6 +591,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-b9ffc66ae31064e5dd6a584a",
+      "title": "Divas Live - Pop Queens Unite",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-28",
+      "end": "2027-01-28",
+      "venue": "The Pearl",
+      "url": "https://www.smartshanghai.com/event/divas-live-pop-queens-unite-at-the-pearl-2026-02-04",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/divas-live-pop-queens-unite-at-the-pearl-2026-02-04",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/17/8d2eec39-98f1-468b-9286-2c0910e2c703.png",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "crawl-1fe9ff895d32feb1d481a690",
       "title": "Yuja Wang – Piano Recital",
       "region": "UAE",
@@ -588,6 +645,25 @@
       "status": "scheduled",
       "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1796018190700-370439442.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
+      "id": "crawl-385cb3e274e007950688d5e4",
+      "title": "Imagine Dragons & 2000s Pop Tribute Concert",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "venue": "The Pearl",
+      "url": "https://www.smartshanghai.com/event/imagine-dragons-2000s-pop-tribute-concert-at-the-pearl",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/imagine-dragons-2000s-pop-tribute-concert-at-the-pearl",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/08/05/6a1d218d-fc59-47ab-aae1-b12de7d44352.png",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1282,8 +1358,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 18,
-      "records": 17,
+      "pages": 17,
+      "records": 16,
       "errors": [],
       "status": "ok"
     },
@@ -1319,8 +1395,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 19,
-      "records": 17,
+      "pages": 24,
+      "records": 22,
       "errors": [],
       "status": "ok"
     },
