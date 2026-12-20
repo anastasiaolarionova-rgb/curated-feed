@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:06:45.341229+00:00",
+  "updated": "2026-12-20T03:05:58.519015+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -18,25 +18,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/03/341adb26-dc44-48cf-bcfd-d2fedc2ede57.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-5c578335d955353353e6317e",
-      "title": "Dukan Al Alab – The Play",
-      "region": "UAE",
-      "city": "Downtown Dubai",
-      "date": "2026-12-19",
-      "end": "2026-12-19",
-      "venue": "Dubai Opera",
-      "url": "https://www.dubaiopera.com/en/events/comedy/dukan-al-alab-the-play",
-      "officialUrl": "https://www.dubaiopera.com/en/events/comedy/dukan-al-alab-the-play",
-      "ticketUrl": "https://www.dubaiopera.com/en/events/comedy/dukan-al-alab-the-play",
-      "category": "Other",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1797591673559-753692454.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1305,14 +1286,10 @@
     },
     {
       "source": "SoldOut",
-      "pages": 3,
+      "pages": 0,
       "records": 0,
       "errors": [
-        "redirect; update source URL manually",
-        "redirect; update source URL manually",
-        "redirect; update source URL manually",
-        "redirect; update source URL manually",
-        "redirect; update source URL manually"
+        "robots unavailable or restricted"
       ],
       "status": "no parseable events / check source"
     },
@@ -1339,8 +1316,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 17,
-      "records": 16,
+      "pages": 16,
+      "records": 15,
       "errors": [],
       "status": "ok"
     },
