@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:16:55.533265+00:00",
+  "updated": "2026-12-22T03:16:01.538464+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -550,6 +550,25 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/17/8d2eec39-98f1-468b-9286-2c0910e2c703.png",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
+      "id": "crawl-c66016ac64d267c30165b09e",
+      "title": "100 Years of Jazz",
+      "region": "UAE",
+      "city": "Downtown Dubai",
+      "date": "2027-01-28",
+      "end": "2027-01-28",
+      "venue": "Dubai Opera",
+      "url": "https://www.dubaiopera.com/en/events/jazz/100-years-of-jazz",
+      "officialUrl": "https://www.dubaiopera.com/en/events/jazz/100-years-of-jazz",
+      "ticketUrl": "https://www.dubaiopera.com/en/events/jazz/100-years-of-jazz",
+      "category": "Other",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1797835298923-344064012.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1280,7 +1299,7 @@
     },
     {
       "source": "Rialto tickets",
-      "pages": 26,
+      "pages": 25,
       "records": 0,
       "errors": [],
       "status": "no parseable events / check source"
@@ -1301,8 +1320,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 15,
-      "records": 14,
+      "pages": 16,
+      "records": 15,
       "errors": [],
       "status": "ok"
     },
@@ -1311,7 +1330,7 @@
       "pages": 0,
       "records": 0,
       "errors": [
-        "robots unavailable or restricted"
+        "redirect; update source URL manually"
       ],
       "status": "no parseable events / check source"
     },
@@ -1339,9 +1358,9 @@
     {
       "source": "SmartShanghai",
       "pages": 23,
-      "records": 0,
+      "records": 21,
       "errors": [],
-      "status": "no parseable events / check source"
+      "status": "ok"
     },
     {
       "source": "Ticketmaster Singapore",
