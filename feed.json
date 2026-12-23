@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:16:01.538464+00:00",
+  "updated": "2026-12-23T03:12:29.880753+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -21,12 +21,12 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
-      "id": "crawl-c455ec05ed195cdd67df4937",
+      "id": "crawl-222e2dd33e75aa2c27331229",
       "title": "Max Amini",
       "region": "UAE",
       "city": "Downtown Dubai",
-      "date": "2026-12-22",
-      "end": "2026-12-22",
+      "date": "2026-12-23",
+      "end": "2026-12-23",
       "venue": "Dubai Opera",
       "url": "https://www.dubaiopera.com/en/events/comedy/max-amini",
       "officialUrl": "https://www.dubaiopera.com/en/events/comedy/max-amini",
@@ -132,6 +132,25 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/15/aabd1c75-ecc5-4b49-922d-d267c811ebaa.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
+      "id": "crawl-f264f7e2baab57ab5a3ca4a8",
+      "title": "Vienna Sounds Symphony Orchestra: 2027 New Year Concert",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2026-12-29",
+      "end": "2026-12-29",
+      "venue": "Shanghai City Theatre",
+      "url": "https://www.smartshanghai.com/event/vienna-sounds-symphony-orchestra-2027-new-year-concert-2026-12-31",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/vienna-sounds-symphony-orchestra-2027-new-year-concert-2026-12-31",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/22/b8acaee7-6d2d-4db1-b1b6-515a04050d2e.png",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1273,6 +1292,25 @@
       "image": "https://dynamicmedia.livenationinternational.com/z/u/f/8d05629b-3345-42d6-b700-80bfae7c398a.jpg?format=webp&quality=75&width=1920",
       "imageCredit": "Official promoter artwork",
       "status": "scheduled"
+    },
+    {
+      "id": "crawl-70de5433335fa13cbc9213da",
+      "title": "The Great Gatsby",
+      "region": "UAE",
+      "city": "Downtown Dubai",
+      "date": "2027-04-22",
+      "end": "2027-04-22",
+      "venue": "Dubai Opera",
+      "url": "https://www.dubaiopera.com/en/events/dance/the-great-gatsby",
+      "officialUrl": "https://www.dubaiopera.com/en/events/dance/the-great-gatsby",
+      "ticketUrl": "https://www.dubaiopera.com/en/events/dance/the-great-gatsby",
+      "category": "Other",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1797490078932-31678690.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
     }
   ],
   "discoveries": [],
@@ -1299,7 +1337,7 @@
     },
     {
       "source": "Rialto tickets",
-      "pages": 25,
+      "pages": 23,
       "records": 0,
       "errors": [],
       "status": "no parseable events / check source"
@@ -1320,8 +1358,8 @@
     },
     {
       "source": "Dubai Opera",
-      "pages": 16,
-      "records": 15,
+      "pages": 17,
+      "records": 16,
       "errors": [],
       "status": "ok"
     },
@@ -1343,9 +1381,11 @@
     },
     {
       "source": "Tokyo events",
-      "pages": 26,
+      "pages": 0,
       "records": 0,
-      "errors": [],
+      "errors": [
+        "robots unavailable or restricted"
+      ],
       "status": "no parseable events / check source"
     },
     {
@@ -1357,8 +1397,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 23,
-      "records": 21,
+      "pages": 24,
+      "records": 22,
       "errors": [],
       "status": "ok"
     },
