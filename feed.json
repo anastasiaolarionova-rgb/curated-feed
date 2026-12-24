@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:12:29.880753+00:00",
+  "updated": "2026-12-24T03:14:09.748725+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -18,25 +18,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/03/341adb26-dc44-48cf-bcfd-d2fedc2ede57.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-222e2dd33e75aa2c27331229",
-      "title": "Max Amini",
-      "region": "UAE",
-      "city": "Downtown Dubai",
-      "date": "2026-12-23",
-      "end": "2026-12-23",
-      "venue": "Dubai Opera",
-      "url": "https://www.dubaiopera.com/en/events/comedy/max-amini",
-      "officialUrl": "https://www.dubaiopera.com/en/events/comedy/max-amini",
-      "ticketUrl": "https://www.dubaiopera.com/en/events/comedy/max-amini",
-      "category": "Other",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1797434134731-395130624.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -94,6 +75,25 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/07/4a9875ce-9e69-45a5-8387-4a49f4508c36.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
+      "id": "crawl-7c340f670227ba2f01909300",
+      "title": "Max Amini",
+      "region": "UAE",
+      "city": "Downtown Dubai",
+      "date": "2026-12-25",
+      "end": "2026-12-25",
+      "venue": "Dubai Opera",
+      "url": "https://www.dubaiopera.com/en/events/comedy/max-amini",
+      "officialUrl": "https://www.dubaiopera.com/en/events/comedy/max-amini",
+      "ticketUrl": "https://www.dubaiopera.com/en/events/comedy/max-amini",
+      "category": "Other",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1797434134731-395130624.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -454,7 +454,7 @@
       "priority": "High",
       "status": "scheduled",
       "comment": "Automatically indexed from Dubai Opera. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1793106224482-301648937.jpg",
+      "image": "https://imagesopera.nuviotech.co/uploads/images/upload-1798012628694-614734716.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -1381,11 +1381,9 @@
     },
     {
       "source": "Tokyo events",
-      "pages": 0,
+      "pages": 26,
       "records": 0,
-      "errors": [
-        "robots unavailable or restricted"
-      ],
+      "errors": [],
       "status": "no parseable events / check source"
     },
     {
