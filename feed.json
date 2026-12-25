@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:14:09.748725+00:00",
+  "updated": "2026-12-25T03:14:04.053798+00:00",
   "events": [
     {
       "id": "crawl-d2dd1ec6908126aa0b72af90",
@@ -18,25 +18,6 @@
       "status": "scheduled",
       "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
       "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/03/341adb26-dc44-48cf-bcfd-d2fedc2ede57.jpg",
-      "imageCredit": "Source listing image; rights remain with owner"
-    },
-    {
-      "id": "crawl-51a33880c5bf0c53024a5e49",
-      "title": "The Divas’ Legacy – A Night of Western Pop Divas",
-      "region": "China",
-      "city": "Shanghai",
-      "date": "2026-12-24",
-      "end": "2026-12-24",
-      "venue": "Jazz at Lincoln Center Shanghai",
-      "url": "https://www.smartshanghai.com/event/the-divas-legacy-a-night-of-western-pop-divas-2026-12-24",
-      "officialUrl": "",
-      "ticketUrl": "https://www.smartshanghai.com/event/the-divas-legacy-a-night-of-western-pop-divas-2026-12-24",
-      "category": "Music",
-      "genre": "",
-      "priority": "High",
-      "status": "scheduled",
-      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
-      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/07/2f052793-6841-478d-9e5e-d336ef84dde3.jpg",
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
@@ -211,6 +192,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-e5c2e3a7a536d536ee7ee38b",
+      "title": "New Year's Eve: John Shanghai and Friends – Golden Hits All Night",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2026-12-31",
+      "end": "2026-12-31",
+      "venue": "Jazz at Lincoln Center Shanghai",
+      "url": "https://www.smartshanghai.com/event/new-year-s-eve-john-shanghai-and-friends-golden-hits-all-night-2026-12-31",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/new-year-s-eve-john-shanghai-and-friends-golden-hits-all-night-2026-12-31",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/24/5828d6d2-b5e9-4e49-b3b2-a29d6a31ac9c.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "etko-deborahdeluca",
       "title": "Deborah de Luca",
       "region": "Cyprus",
@@ -228,6 +228,25 @@
       "image": "https://www.back.etkocyprus.com/attachments/d6KQmrPJ7UekLKUpydM4UtOg9oZElOmejWLZ6fTv.jpg",
       "imageCredit": "Source listing image; rights remain with owner",
       "status": "scheduled"
+    },
+    {
+      "id": "crawl-c1e394e39283f40bed983325",
+      "title": "Art Baden Quartet: Classic Jazz Reimagined",
+      "region": "China",
+      "city": "Shanghai",
+      "date": "2027-01-01",
+      "end": "2027-01-13",
+      "venue": "Jazz at Lincoln Center Shanghai",
+      "url": "https://www.smartshanghai.com/event/art-baden-quartet-classic-jazz-reimagined",
+      "officialUrl": "",
+      "ticketUrl": "https://www.smartshanghai.com/event/art-baden-quartet-classic-jazz-reimagined",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from SmartShanghai. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://images.smartshanghai.com.cn/uploads/repository/2026/12/24/1922d51f-6534-4887-b6ba-0744e4062729.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
     },
     {
       "id": "crawl-b16450c7aa9c73304b91ce32",
@@ -800,6 +819,25 @@
       "imageCredit": "Source listing image; rights remain with owner"
     },
     {
+      "id": "crawl-cf39292f174bad881043b393",
+      "title": "Mathame",
+      "region": "Cyprus",
+      "city": "Limassol",
+      "date": "2027-02-19",
+      "end": "2027-02-19",
+      "venue": "ETKO",
+      "url": "https://etkocyprus.com/events/mathame",
+      "officialUrl": "https://etkocyprus.com/events/mathame",
+      "ticketUrl": "",
+      "category": "Music",
+      "genre": "",
+      "priority": "High",
+      "status": "scheduled",
+      "comment": "Automatically indexed from ETKO. Check the programme and ticket availability; not yet editorially reviewed.",
+      "image": "https://www.back.etkocyprus.com/attachments/Ool2Ngq4NYrDOqYs1p7RykRqboqJ52z1GOvXEpoT.jpg",
+      "imageCredit": "Source listing image; rights remain with owner"
+    },
+    {
       "id": "crawl-0261544927bf1414b3c4c0ff",
       "title": "The Art of the PreludeâJaeden Izik-Dzurko Piano Recital",
       "region": "Hong Kong",
@@ -1317,8 +1355,8 @@
   "sourceHealth": [
     {
       "source": "ETKO",
-      "pages": 5,
-      "records": 4,
+      "pages": 6,
+      "records": 5,
       "errors": [],
       "status": "ok"
     },
@@ -1395,8 +1433,8 @@
     },
     {
       "source": "SmartShanghai",
-      "pages": 24,
-      "records": 22,
+      "pages": 25,
+      "records": 23,
       "errors": [],
       "status": "ok"
     },
